@@ -1,1 +1,1 @@
-Welcome to the MPGP documentation!
+Moved to [https://mpgp.github.io/Documentation/](https://mpgp.github.io/Documentation/)
